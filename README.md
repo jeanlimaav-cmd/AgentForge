@@ -80,8 +80,7 @@ We’re looking for a volunteer UI/UX collaborator—ideally someone who’s gen
 
 ## Contact Us
 
-- **Email**: contact@agentforge.net
-- **Discord**: Join our [Discord Server](https://discord.gg/ttpXHUtCW6)
+- **Email**: jeanlimaav@gmail.com
 
 ---
 
