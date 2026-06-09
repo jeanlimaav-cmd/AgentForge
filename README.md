@@ -21,8 +21,7 @@ Whether you're new to AI agents or building advanced cognitive systems, **AgentF
 1. [Features](#features)
 2. [Documentation](#documentation)
 3. [Contributing](#contributing)
-4. [Contact Us](#contact-us)
-5. [License](#license)
+4. [License](#license)
 
 ---
 
